@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>نصائح العناية بالكلاب</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+transition:0.3s;
+}
+
+/* الهيدر */
+
+header{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* القائمة */
+
+nav{
+background:#34495e;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:12px;
+font-weight:bold;
+color:white;
+display:inline-block;
+}
+
+/* القسم */
+
+.section{
+padding:50px;
+text-align:center;
+}
+
+/* صندوق المحتوى */
+
+.box{
+background:white;
+padding:30px;
+width:85%;
+margin:auto;
+border-radius:12px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+line-height:1.9;
+text-align:right;
+transition:0.3s;
+}
+
+/* الفوتر */
+
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+color:white;
+}
+
+/* Dark Mode */
+
+.dark{
+background:#1e1e1e;
+color:white;
+}
+
+.dark .box{
+background:#2e2e2e;
+color:white;
+}
+
+/* الأزرار */
+
+.btn{
+background:#27ae60;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+margin:5px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#2ecc71;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.box{
+width:90%;
+}
+
+nav a{
+display:block;
+margin:8px 0;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>نصائح العناية بالكلاب</h1>
+</header>
+
+<nav>
+
+<a href="index.html">الرئيسية</a>
+<a href="about.html">من نحن</a>
+<a href="services.html">الخدمات</a>
+<a href="packages.html">الحزم</a>
+<a href="gallery.html">معرض الصور</a>
+<a href="tips.html">نصائح العناية</a>
+<a href="faq.html">الأسئلة الشائعة</a>
+<a href="contact.html">اتصل بنا</a>
+<a href="booking.html">احجز الآن</a>
+
+</nav>
+
+<section class="section">
+
+<h2 id="titleText">🐶 نصائح العناية بالكلاب</h2>
+
+<!-- أدوات الوصول -->
+
+<div style="text-align:center;margin-bottom:20px;">
+
+<button class="btn" onclick="toggleTheme()">🌙 الأبيض والأسود</button>
+<button class="btn" onclick="changeLanguage()">🌍 تغيير اللغة</button>
+<button class="btn" onclick="zoomIn()">➕ تكبير</button>
+<button class="btn" onclick="zoomOut()">➖ تصغير</button>
+
+</div>
+
+<div class="box" id="contentBox">
+
+<h2>🐶 أهمية العناية بالكلاب</h2>
+
+<p>
+تعتبر العناية بالكلاب جزءاً أساسياً من الحفاظ على صحتها وسعادتها.  
+الكلاب تحتاج إلى اهتمام يومي يشمل الطعام المناسب، التمارين الرياضية، والنظافة الشخصية.  
+العناية الجيدة تساعد في تقليل الأمراض وتحسين جودة حياة الكلب.
+</p>
+
+<h3>🍖 التغذية الصحية</h3>
+
+<p>
+يجب تقديم طعام متوازن يحتوي على البروتينات والفيتامينات والمعادن الضرورية.
+</p>
+
+<h3>🚶 التمارين اليومية</h3>
+
+<p>
+يُنصح بالمشي من 20 إلى 40 دقيقة يومياً حسب عمر الكلب ونشاطه.
+</p>
+
+<h3>🧼 النظافة والعناية بالشعر</h3>
+
+<p>
+يجب تنظيف الكلب بشكل دوري باستخدام منتجات مخصصة.
+</p>
+
+<h3>🏥 الفحص البيطري</h3>
+
+<p>
+زيارة الطبيب البيطري تساعد في اكتشاف الأمراض مبكراً.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Loving Homes</p>
+</footer>
+
+<script>
+
+/* الوضع الداكن */
+
+function toggleTheme(){
+document.body.classList.toggle("dark");
+}
+
+/* تغيير اللغة */
+
+let lang = "ar";
+
+function changeLanguage(){
+
+let title = document.getElementById("titleText");
+let box = document.getElementById("contentBox");
+
+if(lang === "ar"){
+
+title.innerText = "Dog Care Tips";
+
+box.innerHTML = `
+<h2>Dog Care Tips</h2>
+
+<p>
+Dog care is important to maintain health and happiness.  
+Dogs need proper food, exercise, and hygiene.
+</p>
+
+<h3>Nutrition</h3>
+
+<p>
+Provide balanced food with proteins and vitamins.
+</p>
+
+<h3>Exercise</h3>
+
+<p>
+Walk dogs 20–40 minutes daily.
+</p>
+
+<h3>Hygiene</h3>
+
+<p>
+Clean the dog regularly.
+</p>
+
+<h3>Veterinary Care</h3>
+
+<p>
+Visit the vet regularly.
+</p>
+`;
+
+lang = "en";
+
+}else{
+
+location.reload();
+
+}
+
+}
+
+/* التكبير والتصغير */
+
+let zoomLevel = 100;
+
+function zoomIn(){
+zoomLevel += 10;
+document.body.style.zoom = zoomLevel + "%";
+}
+
+function zoomOut(){
+zoomLevel -= 10;
+document.body.style.zoom = zoomLevel + "%";
+}
+
+</script>
+
+</body>
+</html>

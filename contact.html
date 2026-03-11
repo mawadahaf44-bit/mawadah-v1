@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>اتصل بنا</title>
+
+<!-- مكتبة الأيقونات -->
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+transition:0.3s;
+}
+
+/* الهيدر */
+
+header{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* القائمة */
+
+nav{
+background:#34495e;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:12px;
+font-weight:bold;
+display:inline-block;
+}
+
+/* القسم */
+
+.section{
+padding:50px;
+text-align:center;
+}
+
+/* صندوق النموذج */
+
+.box{
+background:white;
+padding:40px;
+width:60%;
+margin:auto;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+/* المدخلات */
+
+input, textarea{
+width:100%;
+padding:12px;
+margin-top:15px;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+/* الأزرار */
+
+.btn{
+background:#27ae60;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:8px;
+margin:5px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#2ecc71;
+transform:translateY(-3px);
+}
+
+/* الفوتر */
+
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+/* أيقونات السوشيال */
+
+.social{
+margin-top:15px;
+}
+
+.social a{
+font-size:28px;
+margin:10px;
+text-decoration:none;
+display:inline-block;
+transition:0.3s;
+}
+
+.social a:hover{
+transform:scale(1.3);
+}
+
+/* ألوان الأيقونات */
+
+.instagram{ color:#E1306C; }
+.facebook{ color:#1877F2; }
+.twitter{ color:#000000; }
+
+/* Dark Mode */
+
+.dark{
+background:#1e1e1e;
+color:white;
+}
+
+.dark .box{
+background:#2e2e2e;
+color:white;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.box{
+width:90%;
+}
+
+nav a{
+display:block;
+margin:8px 0;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1 id="titleText">فندق Loving Homes للكلاب</h1>
+</header>
+
+<nav>
+
+<a href="index.html">الرئيسية</a>
+<a href="about.html">من نحن</a>
+<a href="services.html">الخدمات</a>
+<a href="packages.html">الحزم</a>
+<a href="gallery.html">معرض الصور</a>
+<a href="tips.html">نصائح العناية</a>
+<a href="faq.html">الأسئلة الشائعة</a>
+<a href="contact.html">اتصل بنا</a>
+<a href="booking.html">احجز الآن</a>
+
+</nav>
+
+<section class="section">
+
+<h2 id="pageTitle">اتصل بنا</h2>
+
+<div style="text-align:center;margin-bottom:20px;">
+
+<button class="btn" onclick="toggleTheme()">🌙 Dark / Light</button>
+<button class="btn" onclick="changeLanguage()">🌍 تغيير اللغة</button>
+<button class="btn" onclick="zoomIn()">➕ تكبير</button>
+<button class="btn" onclick="zoomOut()">➖ تصغير</button>
+
+</div>
+
+<div class="box">
+
+<form>
+
+<input type="text" placeholder="الاسم الكامل" required>
+
+<input type="email" placeholder="البريد الإلكتروني" required>
+
+<textarea placeholder="اكتب رسالتك هنا"></textarea>
+
+<button class="btn" type="submit">إرسال</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Loving Homes</p>
+
+<div class="social">
+
+<a href="https://www.instagram.com" target="_blank" class="instagram">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.facebook.com" target="_blank" class="facebook">
+<i class="fab fa-facebook"></i>
+</a>
+
+<a href="https://twitter.com" target="_blank" class="twitter">
+<i class="fab fa-x-twitter"></i>
+</a>
+
+</div>
+
+</footer>
+
+<script>
+
+/* Dark Mode */
+
+function toggleTheme(){
+document.body.classList.toggle("dark");
+}
+
+/* تغيير اللغة */
+
+let lang="ar";
+
+function changeLanguage(){
+
+if(lang==="ar"){
+document.getElementById("pageTitle").innerText="Contact Us";
+lang="en";
+}else{
+document.getElementById("pageTitle").innerText="اتصل بنا";
+lang="ar";
+}
+
+}
+
+/* التكبير والتصغير */
+
+let zoomLevel=100;
+
+function zoomIn(){
+zoomLevel+=10;
+document.body.style.zoom=zoomLevel+"%";
+}
+
+function zoomOut(){
+zoomLevel-=10;
+document.body.style.zoom=zoomLevel+"%";
+}
+
+</script>
+
+</body>
+</html>
